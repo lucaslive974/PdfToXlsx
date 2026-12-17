@@ -88,7 +88,7 @@ function reconstructLine(words: PdfLineCharacters) {
 }
 
 function getLinha(pdfLine: string) {
-  const match = pdfLine.match(/Grupo da Linha:\s+(?<line>\d{2,4})/)
+  const match = pdfLine.match(/Grupo da Linha:\s+(?<line>[a-zA-Z0-9]+)(?=\s|$)/)
   if(!match?.groups) throw new Error("Linha não encontrada")
 
   const { line } = match.groups
