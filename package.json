@@ -1,6 +1,6 @@
 {
   "name": "pdftoxlsx",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "description": "Read a specific bussiness PDF with OCR and return a XLSX with the data formatted",
   "main": "dist/index.js",
   "scripts": {
@@ -23,6 +23,8 @@
   "pkg": {
     "assets": ".env",
     "outputPath": "bin",
-    "targets": ["node14-win", "node14-linux", "node14-macos"]
+    "targets": [
+      "node14-win"
+    ]
   }
 }
